@@ -18,7 +18,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: generate youtube music widget
-        uses: daeun503/profile-music-widget@v1
+        uses: MaybeItsAdam/profile-music-widget@main
         with:
           playlist_id: PLvBe2r65e9pHdbVwCSTlb4bf1IKBjWM_B
           theme: default.svg
